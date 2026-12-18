@@ -1,0 +1,14 @@
+
+The binary system is a method of counting, in which any quantity is counted by groups equal to the positive powers of two, that is in groups of two to the zero or ones, 2 to the one or twos, 2 to the two or fours, 2 to the third or eights, and so on. Because each place can hold up to 1 element, the binary system uses two symbols: the digits 0 and 1.
+
+The C M A V binary digital abacus is a tool for learning about binary numerical system. It can also be used to perform basic arithmetic operations: addition, subtraction, multiplication, and division.
+
+The abacus consists of horizontal boxes, representing different place values—for example, order n, ..., order two, order one, and order zero. There's a deposit with beads positioned to their right. These beads can be dragged into the boxes; they represent units color green, groups of twos color blue, groups of fours color orange, groups of eights color red, and so on. Above each box, there is a label indicating its place value. Below each box, there are two areas: one showing the contents of the box,  zero or one, and directly beneath that, the numerical value represented by those contents.
+
+For example, to represent the binary number one zero one, you would drag one unit into the order 0 green box , nothing into the order 1 blue box, and one group of fours into the order 2 orange box. Each symbol’s value depends on the box it occupies. The "1" on the right represents one unit; the next "1" to its left represents 1 group of fours or fours units. Altogether, one zero one in binary equals 4 + 0 + 1 = 5 in decimal.
+
+Note that each box can hold a maximum of one bead. If you add two beads to the green box, they will disappear, and a single bead of twos will appear in the blue box for the next place value of order 1. The same logic applies to all subsequent positions.
+
+Now it’s time to practice! Click the "Generate a number" button, then use the beads and boxes to represent the three-digit number that appears. Click the "Reset" button and repeat the process until you are confident that you understand the decimal number system.
+
+What is the largest binary number that can be represented using 3 digits?
